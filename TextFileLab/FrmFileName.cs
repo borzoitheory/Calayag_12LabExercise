@@ -10,11 +10,19 @@ using System.Windows.Forms;
 
 namespace TextFileLab
 {
-    public partial class Form1 : Form
+    public partial class FrmFileName : Form
     {
-        public Form1()
+        public FrmFileName()
         {
             InitializeComponent();
+        }
+
+        public static string SetFileName;
+
+        private void btnOkay_Click(object sender, EventArgs e)
+        {
+            SetFileName = txtFileName.Text + ".txt";
+            this.Close();
         }
     }
 }
